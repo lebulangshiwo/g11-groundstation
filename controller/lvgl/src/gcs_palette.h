@@ -1,0 +1,19 @@
+#ifndef GCS_PALETTE_H
+#define GCS_PALETTE_H
+
+#define GCS_COLOR_BACKGROUND 0x000000
+#define GCS_COLOR_BAR        0x000000
+#define GCS_COLOR_PANEL      0x000000
+#define GCS_COLOR_DIALOG     0x141414
+#define GCS_COLOR_CONTROL    0x1c1c1c
+#define GCS_COLOR_ACTIVE     0x303030
+#define GCS_COLOR_PRESSED    0x404040
+#define GCS_COLOR_DISABLED   0x101010
+#define GCS_COLOR_INACTIVE   0x888888
+#define GCS_COLOR_BORDER     0x474747
+#define GCS_COLOR_TEXT       0xf1f1f1
+#define GCS_COLOR_MUTED      0xb0b0b0
+#define GCS_COLOR_ACCENT     0xe4e4e4
+#define GCS_COLOR_WARNING    0xe8be78
+
+#endif
